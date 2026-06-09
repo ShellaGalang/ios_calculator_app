@@ -42,6 +42,7 @@ class ViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        
         // Do any additional setup after loading the view.
         
         // Display label UI
@@ -65,6 +66,17 @@ class ViewController: UIViewController {
     @IBAction func numberTapped(_ sender: UIButton) {
         let number = sender.titleLabel?.text ?? ""
         displayLabel.text = number
+    }
+    
+    @IBAction func tableViewNavigation(_ sender: Any) {
+        
+        let storyBoard = UIStoryboard(name: "Main", bundle: nil)
+        
+        if let tableViewVC = storyBoard.instantiateViewController(withIdentifier: "TouristSpotViewController") as? TouristSpotViewController {
+            
+            navigationController?.pushViewController(tableViewVC, animated: true)
+        }
+        
     }
     
     // This function is used to style the buttons of the calculator
