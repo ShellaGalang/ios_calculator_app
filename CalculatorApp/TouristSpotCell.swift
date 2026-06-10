@@ -51,6 +51,7 @@ class TouristSpotCell: UITableViewCell {
         label.font = UIFont.systemFont(ofSize: 13, weight: .regular)
         label.textAlignment = .center
         label.numberOfLines = 0 // allows multiple lines
+        label.lineBreakMode = .byWordWrapping
     }
 
 }

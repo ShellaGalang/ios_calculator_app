@@ -392,26 +392,19 @@
                                                         <constraint firstAttribute="height" constant="200" id="rzF-XC-z4G"/>
                                                     </constraints>
                                                 </imageView>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GOd-N3-KCB">
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GOd-N3-KCB">
                                                     <rect key="frame" x="0.0" y="208" width="370" height="20.333333333333343"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vu0-kJ-dco">
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="249" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vu0-kJ-dco">
                                                     <rect key="frame" x="0.0" y="236.33333333333334" width="370" height="21.333333333333343"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                             </subviews>
-                                            <constraints>
-                                                <constraint firstAttribute="trailing" secondItem="GOd-N3-KCB" secondAttribute="trailing" constant="8" id="5d3-WV-xdE"/>
-                                                <constraint firstAttribute="bottom" secondItem="Vu0-kJ-dco" secondAttribute="bottom" constant="8" id="Ttp-zD-g9a"/>
-                                                <constraint firstAttribute="trailing" secondItem="Vu0-kJ-dco" secondAttribute="trailing" constant="8" id="iiB-dV-Cl5"/>
-                                                <constraint firstItem="GOd-N3-KCB" firstAttribute="leading" secondItem="OWo-hi-Pg6" secondAttribute="leading" constant="8" id="paS-3q-3uN"/>
-                                                <constraint firstItem="Vu0-kJ-dco" firstAttribute="leading" secondItem="OWo-hi-Pg6" secondAttribute="leading" constant="8" id="wZZ-9O-ZrD"/>
-                                            </constraints>
                                         </stackView>
                                     </subviews>
                                     <constraints>
